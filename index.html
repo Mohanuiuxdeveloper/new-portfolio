@@ -1,220 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Mohan Midathana, a UI/UX designer and frontend developer creating accessible digital experiences.">
-  <title>Mohan Midathana | UI/UX Developer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohan Midathana — Junior Business Analyst, UI/UX Designer and Frontend Developer. Explore workflow analytics, design case studies and responsive web projects.">
+  <meta name="theme-color" content="#122421">
+  <meta property="og:title" content="Mohan Midathana | Business Analysis · UX · Frontend">
+  <meta property="og:description" content="From business needs to thoughtful digital experiences. Explore Mohan's work, skills and contact details.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mohanuiuxdeveloper.github.io/new-portfolio/">
+  <title>Mohan Midathana · Business Analyst, UI/UX &amp; Frontend</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="navbar">
-    <a class="logo" href="#home">mohan<span>.</span></a>
-
-    <button id="menuToggle" aria-label="Toggle menu">☰</button>
-
-    <nav id="navLinks" aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Mohan Midathana home"><span class="monogram">mm<span>.</span></span><span class="brand-name">Mohan Midathana</span></a>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="navLinks">Menu <span aria-hidden="true">☰</span></button>
+      <nav aria-label="Main navigation" id="navLinks">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
-
-  <main>
-    <section id="home" class="hero">
+  <main id="main">
+    <section id="home" class="shell hero" aria-labelledby="hero-title">
+      <div class="portrait"><img src="Mohan.jpg.jpg" alt="Portrait of Mohan Midathana" width="2221" height="1280" fetchpriority="high"></div>
       <div class="hero-copy">
-        <p class="eyebrow">UI/UX DESIGNER & FRONTEND DEVELOPER</p>
-        <h1>Hi, I'm <span>Mohan</span>.<br>
-          I build <span>digital experiences</span> that feel effortless.</h1>
-        <p>
-          I design intuitive interfaces and craft responsive, human-centered web experiences
-          with thoughtful detail, clean structure, and modern front-end execution.
-        </p>
-
-        <div class="cta-group">
-          <a class="btn" href="#projects">Explore My Work ↗</a>
-          <a class="btn secondary" href="#contact">Contact Me</a>
-        </div>
-
-        <ul class="quick-stats" aria-label="Portfolio stats">
-          <li><strong>2+</strong><span>Years learning & building</span></li>
-          <li><strong>10+</strong><span>Design & web projects</span></li>
-          <li><strong>100%</strong><span>Focused on user experience</span></li>
-        </ul>
-      </div>
-
-      <div class="hero-visual" aria-label="Profile image">
-        <div class="profile-card">
-          <img src="Mohan.jpg.jpg" alt="Mohan Midathana portrait">
-          <div class="status-badge">
-            <span class="dot"></span>
-            Available for freelance work
-          </div>
-        </div>
+        <p class="overline hero-overline"><span class="availability-dot" aria-hidden="true"></span> Open to relevant career opportunities</p>
+        <h1 id="hero-title">From business needs to <em>better digital experiences.</em></h1>
+        <p class="hero-name">Hi, I’m Mohan Midathana.</p>
+        <p class="hero-desc">Junior Business Analyst with a UI/UX and frontend development background. I connect business workflows, user needs and practical web solutions.</p>
+        <div class="hero-actions"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="btn ghost" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></div>
+        <p class="hero-location">Visakhapatnam, India · Open to remote and hybrid roles</p>
       </div>
     </section>
-
-    <section id="about" class="section">
-      <p class="eyebrow">01 / ABOUT</p>
-      <div class="section-heading">
-        <h2>About Me<span>.</span></h2>
+    <div class="shell discipline-strip" aria-label="Career disciplines">
+      <div><span class="discipline-icon" aria-hidden="true">↳</span><strong>Business Analysis</strong><span>Requirements · Workflows · Reporting</span></div>
+      <div><span class="discipline-icon" aria-hidden="true">◈</span><strong>UI/UX Design</strong><span>Wireframes · Prototypes · Interfaces</span></div>
+      <div><span class="discipline-icon" aria-hidden="true">&lt;/&gt;</span><strong>Frontend Development</strong><span>React · JavaScript · Responsive web</span></div>
+    </div>
+    <section class="shell section work" id="work" aria-labelledby="work-title">
+      <div class="section-top"><div><p class="overline">Selected work</p><h2 id="work-title">Ideas turned into products.</h2></div><p class="section-intro">Explore my portfolio projects, from workflow analysis and design concepts to working frontend applications.</p></div>
+      <div class="filter-bar" aria-label="Filter projects">
+        <button type="button" data-filter="all" class="filter active" aria-pressed="true">All work</button>
+        <button type="button" data-filter="ba" class="filter" aria-pressed="false">Business Analysis</button>
+        <button type="button" data-filter="ux" class="filter" aria-pressed="false">UI/UX</button>
+        <button type="button" data-filter="dev" class="filter" aria-pressed="false">Development</button>
       </div>
-      <div class="about-grid">
-        <div>
-          <p>
-            I'm Mohan Midathana, a UI/UX Designer and frontend developer with a B.Sc. in
-            Computer Science. I enjoy building clean, accessible, and responsive digital
-            experiences that connect product thinking with visual clarity.
-          </p>
-          <p>
-            My work blends design strategy, interface storytelling, and front-end implementation,
-            helping ideas become intuitive experiences across mobile, web, and product design.
-          </p>
-        </div>
-
-        <div class="info-panel">
-          <div>
-            <span class="info-label">Location</span>
-            <strong>India</strong>
+      <p id="projectCount" class="sr-only" role="status" aria-live="polite"></p>
+      <div class="project-grid">
+        <article class="project featured" data-category="ba dev">
+          <div class="project-visual flow-visual" aria-label="Illustration of a Kanban workflow">
+            <div class="flow-board"><div class="flow-head"><strong>FlowBoard</strong><span>Workflow overview</span></div><div class="flow-columns"><div><span class="mini-dot todo"></span> To do<div class="mini-card">New request</div></div><div><span class="mini-dot progress"></span> In progress<div class="mini-card">Review requirements</div></div><div><span class="mini-dot done"></span> Done<div class="mini-card">Validate outcome</div></div></div><div class="flow-bottom"><span>Task status</span><span>Completion rate</span><span>CSV reports</span></div></div>
           </div>
-          <div>
-            <span class="info-label">Specialty</span>
-            <strong>UI/UX + Frontend</strong>
-          </div>
-          <div>
-            <span class="info-label">Focus</span>
-            <strong>Responsive design</strong>
-          </div>
-        </div>
+          <div class="project-info"><div class="tags"><span>Business Analysis</span><span>React</span></div><h3>FlowBoard</h3><p>Task workflows with completion KPIs, priority tracking and CSV reporting. Includes a sample requirements specification, process flow and UAT checklist.</p><div class="project-links"><a href="https://github.com/Mohanuiuxdeveloper/reactkanbanproject#business-analysis--illustrative-case-study" target="_blank" rel="noopener noreferrer">Read BA case study ↗</a><a href="https://github.com/Mohanuiuxdeveloper/reactkanbanproject" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
+        </article>
+        <article class="project featured" data-category="ux">
+          <div class="project-visual image-visual food-visual"><img src="Swiggy-Case-Study.jpg" alt="Cover of Mohan's Swiggy food delivery design concept case study" width="1200" height="675" loading="lazy"></div>
+          <div class="project-info"><div class="tags"><span>UI/UX</span><span>Figma</span></div><h3>Food delivery UX concept</h3><p>Independent design study of a food delivery experience, exploring interface clarity and user flows. An educational project, not commissioned by Swiggy.</p><div class="project-links"><a href="Case%20Study.pdf" target="_blank" rel="noopener">Case study (PDF) ↗</a><a href="https://www.figma.com/proto/BqWpkAzPBZ7t1zlRg6biQ0/Untitled?page-id=0%3A1&amp;node-id=3-3&amp;starting-point-node-id=3%3A3&amp;t=MAAZSI1OuhmDqoVo-1" target="_blank" rel="noopener noreferrer">Prototype ↗</a></div></div>
+        </article>
+        <article class="project" data-category="dev">
+          <div class="project-visual rates-visual"><div class="product-preview"><span class="preview-label">RateLens</span><div class="currency-pair"><span>USD</span><span aria-hidden="true">⇄</span><span>INR</span></div><span class="preview-caption">Convert · Compare · Export</span></div></div>
+          <div class="project-info"><div class="tags"><span>Frontend</span><span>API integration</span></div><h3>RateLens</h3><p>Currency conversion dashboard with exchange-rate date, comparison, history, CSV export and explicit offline/cache status.</p><div class="project-links"><a href="https://github.com/Mohanuiuxdeveloper/currency-converter" target="_blank" rel="noopener noreferrer">View repository ↗</a></div></div>
+        </article>
+        <article class="project" data-category="dev">
+          <div class="project-visual focus-visual"><div class="focus-preview"><div class="dial"><span aria-hidden="true">25:00</span></div><div><strong>FocusDesk</strong><span>World clock</span><span>Focus timer</span><span>Daily tasks</span></div></div></div>
+          <div class="project-info"><div class="tags"><span>Frontend</span><span>JavaScript</span></div><h3>FocusDesk</h3><p>A local-first productivity dashboard with world time zones, configurable focus timer and daily task organization.</p><div class="project-links"><a href="https://github.com/Mohanuiuxdeveloper/Digital-Clock" target="_blank" rel="noopener noreferrer">View repository ↗</a></div></div>
+        </article>
+        <article class="project" data-category="ux">
+          <div class="project-visual image-visual learn-visual"><img src="E-Learn.jpg" alt="E-Learn education interface concept" width="626" height="417" loading="lazy"></div>
+          <div class="project-info"><div class="tags"><span>UI/UX</span><span>Prototype</span></div><h3>E-Learn</h3><p>Education platform concept with approachable learning journeys and a clear visual hierarchy.</p><div class="project-links"><a href="https://www.figma.com/proto/L31Hvd4PCMCIUk590edsCj/Untitled?node-id=2-2&amp;t=h3jpJDdAyuMXa4rs-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=4%3A29" target="_blank" rel="noopener noreferrer">View prototype ↗</a></div></div>
+        </article>
+      </div>
+      <div class="work-footer"><a href="https://github.com/Mohanuiuxdeveloper?tab=repositories" target="_blank" rel="noopener noreferrer">More GitHub projects ↗</a><a href="indexfig.html">More design concepts ↗</a></div>
+    </section>
+    <section id="about" class="about-wrap" aria-labelledby="about-title">
+      <div class="shell section about-grid">
+        <div><p class="overline">About me</p><h2 id="about-title">Analytical thinking.<br>Design-led execution.</h2><p class="about-text">I'm a Computer Science graduate, currently working as a Junior Business Analyst with a background in UI/UX design and frontend development. I enjoy turning requirements into clear workflows and making software easier to understand and use.</p><p class="about-text">My approach is to understand the problem, ask the right questions, document the solution, then iterate through design and development.</p><a class="text-link" href="https://www.linkedin.com/in/mohan-uiux" target="_blank" rel="noopener noreferrer">More about my career on LinkedIn ↗</a></div>
+        <div class="career-panel"><h3>Professional background</h3><div class="timeline"><article><span class="timeline-marker"></span><p class="small-label">Current focus</p><h4>Junior Business Analyst</h4><p>Application support, workflow understanding, issue tracking and requirements documentation.</p></article><article><span class="timeline-marker"></span><p class="small-label">Design &amp; technology</p><h4>UI/UX &amp; frontend development</h4><p>Interface design, prototyping, responsive websites and React projects.</p></article><article><span class="timeline-marker"></span><p class="small-label">Education</p><h4>B.Sc. Computer Science</h4><p>Graduated in 2022.</p></article></div></div>
       </div>
     </section>
-
-    <section id="skills" class="section">
-      <p class="eyebrow">02 / TOOLKIT</p>
-      <h2>My Skills<span>.</span></h2>
-
-      <div class="grid skills-grid">
-        <article class="card">
-          <h3>UI/UX Design</h3>
-          <p>Wireframing, prototyping, user flow design, UI systems, and design thinking.</p>
-        </article>
-        <article class="card">
-          <h3>Frontend</h3>
-          <p>HTML5, CSS3, JavaScript, responsive layouts, component styling, and interaction design.</p>
-        </article>
-        <article class="card">
-          <h3>Creative Tools</h3>
-          <p>Figma, Adobe XD, Photoshop, Illustrator, Canva, and visual asset creation.</p>
-        </article>
-        <article class="card">
-          <h3>Workflow</h3>
-          <p>Git, GitHub, VS Code, collaboration, iteration, and clean product handoff.</p>
-        </article>
+    <section class="shell section" id="skills" aria-labelledby="skills-title">
+      <div class="section-top"><div><p class="overline">Toolkit</p><h2 id="skills-title">Skills across the product lifecycle.</h2></div><p class="section-intro">The tools and practices I use to connect business needs with well-designed digital experiences.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">↳</span><h3>Business Analysis</h3><p>Requirements gathering, issue documentation, process mapping, reporting, UAT fundamentals.</p><ul class="skill-pills"><li>Excel</li><li>Google Sheets</li><li>SQL fundamentals</li><li>Power BI basics</li></ul></article>
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">◈</span><h3>UI/UX Design</h3><p>User flows, wireframes, responsive UI, visual design, interactive prototyping and design systems.</p><ul class="skill-pills"><li>Figma</li><li>Adobe XD</li><li>Photoshop</li><li>Canva</li></ul></article>
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span><h3>Frontend Development</h3><p>Accessible interfaces, component-based development, client-side interactions and version control.</p><ul class="skill-pills"><li>HTML/CSS</li><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>Git/GitHub</li></ul></article>
       </div>
     </section>
-
-    <section class="section process-section">
-      <p class="eyebrow">03 / PROCESS</p>
-      <h2>How I work<span>.</span></h2>
-      <div class="grid process-grid">
-        <article class="card process-card">
-          <span class="step">01</span>
-          <h3>Discovery</h3>
-          <p>Understand goals, target users, and product needs before I design anything.</p>
-        </article>
-        <article class="card process-card">
-          <span class="step">02</span>
-          <h3>Design</h3>
-          <p>Create wireframes and interfaces that are intuitive, clean, and aligned to the brand.</p>
-        </article>
-        <article class="card process-card">
-          <span class="step">03</span>
-          <h3>Build</h3>
-          <p>Translate the final design into responsive, functional experiences with strong front-end quality.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <p class="eyebrow">04 / SELECTED WORK</p>
-      <h2>My Projects<span>.</span></h2>
-
-      <div class="filters" aria-label="Project filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="design">UI/UX</button>
-        <button class="filter-btn" data-filter="development">Development</button>
-        <button class="filter-btn" data-filter="web">Websites</button>
-      </div>
-
-      <div class="grid project-grid">
-        <article class="card project" data-category="design">
-          <div class="project-thumb thumb-one"></div>
-          <div class="project-copy">
-            <h3>Delivery App UI</h3>
-            <p>Food delivery app concept focused on intuitive flows and clean product storytelling.</p>
-            <span>Figma · UI/UX</span>
-          </div>
-        </article>
-
-        <article class="card project" data-category="design">
-          <div class="project-thumb thumb-two"></div>
-          <div class="project-copy">
-            <h3>Edu Learn</h3>
-            <p>Educational platform design with engaging onboarding and simplified learning paths.</p>
-            <span>Figma · Prototyping</span>
-          </div>
-        </article>
-
-        <article class="card project" data-category="development">
-          <div class="project-thumb thumb-three"></div>
-          <div class="project-copy">
-            <h3>Kanban Board</h3>
-            <p>Task management interface built to support productivity and clear visual hierarchy.</p>
-            <span>React · JavaScript · CSS</span>
-          </div>
-        </article>
-
-        <article class="card project" data-category="web">
-          <div class="project-thumb thumb-four"></div>
-          <div class="project-copy">
-            <h3>Restaurant Website</h3>
-            <p>Responsive web concept designed for brand storytelling, menu clarity, and conversions.</p>
-            <span>HTML · CSS · WordPress</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <p class="eyebrow">05 / CONTACT</p>
-      <h2>Let's work together<span>.</span></h2>
-
-      <div class="contact-layout">
-        <form id="contactForm">
-          <input name="name" placeholder="Your name" required>
-          <input name="email" type="email" placeholder="Your email" required>
-          <textarea name="message" placeholder="Your message" required></textarea>
-          <button class="btn" type="submit">Send Message ↗</button>
-        </form>
-
-        <aside class="contact-details">
-          <p>Email: mmuiuxdeveloper@gmail.com</p>
-          <p>
-            <a href="https://www.linkedin.com/in/mohan-uiux" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            &nbsp; · &nbsp;
-            <a href="https://github.com/Mohanuiuxdeveloper" target="_blank" rel="noreferrer">GitHub ↗</a>
-          </p>
-        </aside>
-      </div>
+    <section class="shell section contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="overline">Contact</p><h2 id="contact-title">Let's build something useful.</h2><p>I'm open to conversations about Junior Business Analyst, UI/UX and frontend development roles.</p><div class="contact-links"><a href="mailto:mmuiuxdeveloper@gmail.com">mmuiuxdeveloper@gmail.com ↗</a><a href="https://www.linkedin.com/in/mohan-uiux" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Mohanuiuxdeveloper" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+      <form id="contactForm"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"><label for="email">Email</label><input id="email" name="email" autocomplete="email" type="email" required placeholder="you@example.com"><label for="message">Message</label><textarea id="message" name="message" rows="4" required placeholder="Tell me what you have in mind"></textarea><button type="submit" class="btn primary">Open email draft ↗</button><p class="form-note">Opens your email app. Nothing is sent automatically.</p></form>
     </section>
   </main>
-
-  <footer>
-    <p>© <span id="year"></span> Mohan Midathana. Built with care.</p>
-  </footer>
+  <footer class="shell footer"><p>© <span id="year">2026</span> Mohan Midathana</p><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
