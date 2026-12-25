@@ -27,6 +27,6 @@ Then open http://localhost:8000. The landing page uses semantic HTML, responsive
 - Category filters support projects relevant to multiple role types.
 - Mobile navigation, keyboard focus, reduced-motion preferences, and live filter count.
 - Contact form creates a mailto draft; it does not transmit or store submissions.
-- Original portrait and design images are reused as-is. Older portfolio artifacts remain in the repository.
+- The newly supplied portrait is used unchanged; the existing concept artwork remains intact. Project illustrations are labeled as concept previews. Older portfolio artifacts remain in the repository.
 - External Figma links and source repositories are supplied as project references; the site does not claim external prototypes or live demos are always available.
 - Work is presented as portfolio work; no unverified outcome metrics or client claims are included.
